@@ -1,0 +1,90 @@
+schema_version = 1
+[[root]]
+path = ".cargo"
+status = "active"
+phase = "P00"
+purpose = "Cargo alias"
+
+[[root]]
+path = ".github"
+status = "active"
+phase = "P00"
+purpose = "CI and review configuration"
+
+[[root]]
+path = "contracts"
+status = "active"
+phase = "P00"
+purpose = "Machine-readable contracts"
+
+[[root]]
+path = "docs"
+status = "active"
+phase = "P00"
+purpose = "Architecture and decisions"
+
+[[root]]
+path = "tests"
+status = "active"
+phase = "P00"
+purpose = "Contract negative tests"
+
+[[root]]
+path = "tools"
+status = "active"
+phase = "P00"
+purpose = "Quality tools"
+
+[[root]]
+path = "crates"
+status = "planned"
+phase = "P01"
+purpose = "Execution implementations"
+
+[[root]]
+path = "apps"
+status = "planned"
+phase = "P04"
+purpose = "Optional mechanism entry points"
+
+[[root]]
+path = "interfaces"
+status = "planned"
+phase = "P05"
+purpose = "Actual integration interfaces"
+
+[[root]]
+path = "qualification"
+status = "planned"
+phase = "P01"
+purpose = "Executable qualification and evidence"
+
+[[root]]
+path = "packaging"
+status = "planned"
+phase = "P04"
+purpose = "Qualified artifacts"
+
+[[root]]
+path = "upstream"
+status = "planned"
+phase = "P08"
+purpose = "License-reviewed Linux source/build boundary"
+
+[[root]]
+path = "hardware"
+status = "planned"
+phase = "P14"
+purpose = "Sanitized hardware fixtures"
+
+[[root]]
+path = "schemas"
+status = "planned"
+phase = "P03"
+purpose = "Versioned substrate-only data formats"
+
+[[root]]
+path = "scripts"
+status = "planned"
+phase = "P04"
+purpose = "Operational tools"

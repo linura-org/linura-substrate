@@ -1,0 +1,5 @@
+# Security model
+
+Untrusted binaries, modules, guest workloads and agent inputs cross validation and bounded execution boundaries. Deny host access by default; require explicit narrow capability handles and independent local isolation. Validate imports, memory/table bounds, allocation, execution fuel/deadlines, device generations and revocation. No raw host handles or general shell access for guests or agents. Runtime return values are not proof of host state.
+
+Trust boundaries include parser/validator, interpreter, compiler/JIT, translation, host interfaces, backend processes, guest kernel, physical devices, firmware, and cross-repository handoff. No ambient permission or automatic grant from local/root identity. Explicitly model nondeterminism and side-channel limitations; do not claim total isolation. Future unsafe or executable memory is narrowly isolated, reviewed and tested with W^X and platform protections. Secrets must never enter logs, process arguments, fixtures or model context. See threat model and Linura's canonical authority rules.

@@ -1,0 +1,3 @@
+# Versioning and release policy
+
+Apply Linura's consumer-contract versioning philosophy. v0.0.0 is a candidate foundation record only; no tag or publication by this commit. Pre-1.0 minor versions correspond to externally meaningful qualified capabilities. Patch versions repair a published contract. Stable requires explicit supported scope, compatibility, security and recovery evidence. Experimental contracts cannot silently become Stable. Public integration into Linura is separately versioned and qualified. No public release without frozen bounded contract, exact-source gates, review, reproducibility/provenance, independently verified artifact promotion and immutable publication.

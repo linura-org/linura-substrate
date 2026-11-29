@@ -1,0 +1,157 @@
+schema_version = 1
+current_phase = "P00"
+candidate_milestone = "v0.0.0"
+published_release = false
+main_linura_scope_changed = false
+
+[[phase]]
+id = "P00"
+title = "Architecture and trustworthy development foundation"
+depends_on = []
+qualification = "foundation"
+status = "in-progress"
+required_evidence = ["contract and governance validation","negative tooling tests","exact-head CI"]
+
+[[phase]]
+id = "P01"
+title = "WebAssembly core decoding, validation and interpreter"
+depends_on = ["P00"]
+qualification = "A"
+status = "planned"
+required_evidence = ["pinned spec and feature manifest","binary and text fixture conformance","malformed input","bounded parsing and allocation","bounded fuel, memory and stack from first execution","instruction semantics and traps"]
+
+[[phase]]
+id = "P02"
+title = "Memory, local scheduling and isolation"
+depends_on = ["P01"]
+qualification = "A"
+status = "planned"
+required_evidence = ["memory/table isolation","fuel and resource quotas","threads and cancellation","cross-instance isolation"]
+
+[[phase]]
+id = "P03"
+title = "WASI and component model"
+depends_on = ["P02"]
+qualification = "A"
+status = "planned"
+required_evidence = ["versioned WIT and canonical ABI","deny-by-default imports","filesystem/network/clock/randomness capability mediation"]
+
+[[phase]]
+id = "P04"
+title = "Native hosted execution"
+depends_on = ["P02","P03"]
+qualification = "A"
+status = "planned"
+required_evidence = ["process isolation","host interface limits","failure and resource exhaustion"]
+
+[[phase]]
+id = "P05"
+title = "Linura integration"
+depends_on = ["P04"]
+qualification = "A"
+status = "planned"
+required_evidence = ["typed observer and executor boundary","one-shot prepared handoff","independent re-observation","durable ambiguity recovery"]
+
+[[phase]]
+id = "P06"
+title = "Compiler IR, JIT and AOT"
+depends_on = ["P02"]
+qualification = "A"
+status = "planned"
+required_evidence = ["interpreter differential tests","W^X","code cache identity","CPU features and trap equivalence"]
+
+[[phase]]
+id = "P07"
+title = "Native binary translation"
+depends_on = ["P06"]
+qualification = "A"
+status = "planned"
+required_evidence = ["ISA semantics","signals and atomics","address translation","self-modifying code policy"]
+
+[[phase]]
+id = "P08"
+title = "Linux kernel architecture port and ABI"
+depends_on = ["P03","P07"]
+qualification = "A"
+status = "planned"
+required_evidence = ["license approval before import","kernel boot","syscalls and ABI","processes, signals and memory"]
+
+[[phase]]
+id = "P09"
+title = "Virtual devices, filesystems, networking and IPC"
+depends_on = ["P04","P08"]
+qualification = "A"
+status = "planned"
+required_evidence = ["virtual IRQ and timers","block and network devices","IPC","persistent state and corruption"]
+
+[[phase]]
+id = "P10"
+title = "Checkpoint and execution-state recovery"
+depends_on = ["P09"]
+qualification = "A"
+status = "planned"
+required_evidence = ["versioned checkpoint format","integrity and generation","crash and cancellation","external effects not rolled back implicitly"]
+
+[[phase]]
+id = "P11"
+title = "Browser deployment"
+depends_on = ["P03"]
+qualification = "A/B"
+status = "planned"
+required_evidence = ["pure-Wasm browser mechanism without Linux guest dependency","browser sandbox","worker isolation","bounded JS glue","storage/network limits","browser compatibility"]
+
+[[phase]]
+id = "P12"
+title = "Interactive graphics, media and input"
+depends_on = ["P09"]
+qualification = "A/B"
+status = "planned"
+required_evidence = ["shared graphics and device interfaces","Wayland guest support","native/VM graphics/audio/input","display lifecycle","interactive application acceptance"]
+
+[[phase]]
+id = "P13"
+title = "Interactive qualification and integration"
+depends_on = ["P05","P10","P11","P12"]
+qualification = "B"
+status = "planned"
+required_evidence = ["independent browser and native/VM lanes","browser Linux guest composition with P09","operator and interactive VM evidence","session recovery","accessibility and input","exact integration revisions"]
+
+[[phase]]
+id = "P14"
+title = "Physical hardware mediation and acceleration"
+depends_on = ["P04","P09"]
+qualification = "A/C"
+status = "planned"
+required_evidence = ["capability-scoped device binding","IOMMU and DMA","interrupts","GPU/accelerator mediation","device revocation"]
+
+[[phase]]
+id = "P15"
+title = "Bare-metal supervisor and boot"
+depends_on = ["P02","P06","P09"]
+qualification = "A/C"
+status = "planned"
+required_evidence = ["UEFI boot","MMU and privilege","interrupts and timers","SMP","firmware identity and recovery"]
+
+[[phase]]
+id = "P16"
+title = "Substrate-specific physical devices and firmware"
+depends_on = ["P14","P15"]
+qualification = "A/C"
+status = "planned"
+required_evidence = ["PCIe/USB/NVMe","GPU and display","network and radios","audio and input","power, thermal, suspend/resume and hotplug"]
+
+[[phase]]
+id = "P17"
+title = "Cross-backend compatibility and recovery"
+depends_on = ["P10","P13","P16"]
+qualification = "A/B/C"
+status = "planned"
+required_evidence = ["explicit compatibility matrix","checkpoint portability limits","migration and partial failure","downgrade protection"]
+
+[[phase]]
+id = "P18"
+title = "Full scoped qualification and release readiness"
+depends_on = ["P05","P17"]
+qualification = "A/B/C"
+status = "planned"
+required_evidence = ["exact-source evidence","independent verification","release proof and provenance","declared profiles and hardware support","security review"]

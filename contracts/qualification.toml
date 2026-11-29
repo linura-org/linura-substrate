@@ -1,0 +1,9 @@
+schema_version = 1
+levels = ["A", "B", "C"]
+backends = ["browser", "hosted", "vm", "bare-metal"]
+supported_backends = []
+accepted_evidence = []
+foundation_is_runtime_evidence = false
+virtual_evidence_satisfies_physical = false
+physical_hardware_available = false
+required_identity = ["source_commit", "source_tree", "toolchain", "lockfile", "artifact_digest", "backend", "profile", "fixture", "test_inputs", "result", "verifier"]

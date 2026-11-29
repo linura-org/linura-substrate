@@ -1,0 +1,11 @@
+schema_version = 1
+canonical_repository = "linura-org/linura"
+reviewed_revision = "1a2a34b2750e1dad00c52c4cb98b1f86884567b7"
+mandatory_for_linura = false
+runtime_dependency = false
+compatibility_claim = "none"
+canonical_authority = "linura-control"
+canonical_observation = "linura-observation"
+canonical_provider_contract = "linura-provider-sdk"
+canonical_lifecycle = "request/intent → observe → plan → validate → authorize → prepare → execute → verify → commit → audit → reconcile"
+reference_paths = ["AGENTS.md", "docs/architecture.md", "docs/naming.md", "docs/provider-model.md", "docs/roadmap.md", "contracts/components.toml", "contracts/layering.toml", "docs/qualification/execution-envelopes.md"]

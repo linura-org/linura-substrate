@@ -1,0 +1,162 @@
+schema_version = 1
+claim = "planned-only"
+
+[[capability]]
+id = "wasm-core"
+phase = "P01"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Core binary encoding, validation/type system, sections/imports/exports, control flow, numerics, tables, memory, traps, modules; pinned spec snapshot and official positive/negative spec tests; WAT fixture tooling, bounded allocation/fuel/stack and deterministic error semantics."
+
+[[capability]]
+id = "wasm-feature-extensions"
+phase = "P02"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Individually gate multi-value, reference types, bulk memory, SIMD/relaxed SIMD, threads/atomics, multiple memories, memory64, tail calls, exception handling, GC, extended constants and other reviewed proposals; record exact normative revision, status, tests and unsupported behavior."
+
+[[capability]]
+id = "portable-memory-and-concurrency"
+phase = "P02"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Linear memory, tables, address spaces, checked arithmetic, memory growth, shared memory, atomics, wait/notify, synchronization, stack limits, preemption, cancellation, resource accounting and cross-instance isolation."
+
+[[capability]]
+id = "wasi-component-model"
+phase = "P03"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Separate WASI Preview 1 compatibility from Preview 2/component-model interfaces and future async generations. Pin WIT packages, canonical ABI, resource handles, component linking, interface versions and capabilities. No ambient filesystem, network, clock, entropy, environment or process access."
+
+[[capability]]
+id = "portable-host-interfaces"
+phase = "P03"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Versioned shared local mechanism interfaces for I/O, clock, entropy, scheduling, capability handles and revocation. Explicit endianness, address widths, failure, deadlines and backpressure. Backend-specific native handles never leak into portable contracts."
+
+[[capability]]
+id = "native-hosted"
+phase = "P04"
+backends = ["hosted"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Host process containment, x86-64 initial host, arm64 future, RISC-V research target; record architecture, OS, ABI, endianness, CPU features, process identity, resource limits and platform security mechanisms."
+
+[[capability]]
+id = "linura-integration"
+phase = "P05"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Canonical provider, observer, executor and verifier contracts, exact prepared handoff, local enforcement, replay/expiry/revocation, durable ambiguity and separate verification; per-backend support claims require exact integrated revisions."
+
+[[capability]]
+id = "compiler"
+phase = "P06"
+backends = ["hosted","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "IR semantics, optimization, register allocation, JIT/AOT, target code generation, W^X, relocations, unwind/trap metadata, CPU features, executable cache provenance and interpreter differential testing; benchmark reproducible inputs."
+
+[[capability]]
+id = "binary-translation"
+phase = "P07"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Host/guest ISA matrix; x86-64 and arm64 candidate guest ISAs, RISC-V future; ISA revision, endianness, pointer width, ELF ABI, memory ordering, syscalls/signals, atomics, self-modifying code and translation cache invalidation. No blanket architecture claim."
+
+[[capability]]
+id = "linux-architecture-port"
+phase = "P08"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "License-gated upstream Linux revision and architecture patches, boot, kernel/user ABI, ELF loading, syscall coverage, virtual memory, signals, processes, credentials, namespaces/cgroups and system-call/device boundaries. Record kernel config/toolchain/image and userland compatibility."
+
+[[capability]]
+id = "virtual-devices-and-io"
+phase = "P09"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Virtual interrupts/timers, block/storage, network, console, filesystem and IPC semantics, VirtIO where appropriate, device discovery/reset, queue bounds, persistence and corruption. Separate paravirtual from direct device mechanisms."
+
+[[capability]]
+id = "checkpoint-recovery"
+phase = "P10"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Versioned local state, memory/device quiescence, checksums, snapshot generations, architecture compatibility, cancellation, corruption, crash recovery and migration limits. External effects require Linura reconciliation; no implicit rollback."
+
+[[capability]]
+id = "browser-backend"
+phase = "P11"
+backends = ["browser"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Browser worker and origin sandbox, optional Web APIs, host glue, storage/network/cross-origin policy, threading and browser feature matrix. Pure Wasm lane separate from Linux guest composition; no browser-only core dependency."
+
+[[capability]]
+id = "interactive-devices"
+phase = "P12"
+backends = ["hosted","vm"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Shared graphics/audio/input interfaces, Wayland guest paths, display/resize, keyboard/pointer, accessibility, multimedia, virtual GPU and session recovery. Native and VM lanes independent from browser."
+
+[[capability]]
+id = "interactive-integration"
+phase = "P13"
+backends = ["browser","hosted","vm"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Separate per-target interactive evidence; browser Linux guest requires P09 plus P11; operator, display/audio/input, security, session recovery and exact integration revisions."
+
+[[capability]]
+id = "hardware-mediation"
+phase = "P14"
+backends = ["hosted","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Physical device capabilities, MMIO, IRQ, DMA, IOMMU, CPU/GPU acceleration, passthrough isolation, device generations, revocation, hot-unplug and denied access. Actual maintained hardware evidence for physical claims."
+
+[[capability]]
+id = "bare-metal"
+phase = "P15"
+backends = ["bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "UEFI/boot image and firmware identity, CPU mode/privilege, MMU/page tables, interrupts, timers, SMP, memory maps, ACPI/device-tree where applicable, fault/recovery, secure boot policy and emulated versus physical proof."
+
+[[capability]]
+id = "physical-devices"
+phase = "P16"
+backends = ["bare-metal","hosted","vm"]
+status = "planned"
+specification_revision = "unselected"
+scope = "PCIe, USB, NVMe/block, NIC, wireless/Bluetooth, GPU/display, audio/input, firmware, hotplug, thermal/power, suspend/resume; exact device/driver/controller support and physical evidence."
+
+[[capability]]
+id = "portability-and-migration"
+phase = "P17"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Versioned backend/ISA/ABI compatibility matrix, serialization, explicit nonportable resources, partial failure, integrity, downgrade prevention and reconciliation."
+
+[[capability]]
+id = "performance-and-release"
+phase = "P18"
+backends = ["hosted","browser","vm","bare-metal"]
+status = "planned"
+specification_revision = "unselected"
+scope = "Per-lane reproducible latency, throughput, memory/energy measurements where available, baseline/variance/regression budgets; exact source/build provenance, SBOM, reproducibility, trusted independent evidence verification, immutable release and support promotion."

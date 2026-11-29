@@ -1,0 +1,84 @@
+schema_version = 1
+umbrella = "linura"
+repository = "linura-org/linura-substrate"
+role = "execution-substrate-extension"
+
+[[invariant]]
+id = "I01"
+rule = "One Linura brand and namespace"
+
+[[invariant]]
+id = "I02"
+rule = "No duplicate control, policy, planning or transaction architecture"
+
+[[invariant]]
+id = "I03"
+rule = "No parallel managed mutation lifecycle"
+
+[[invariant]]
+id = "I04"
+rule = "No generic privileged host command interface"
+
+[[invariant]]
+id = "I05"
+rule = "No direct privileged handles for agents or guests"
+
+[[invariant]]
+id = "I06"
+rule = "Deny host capabilities by default"
+
+[[invariant]]
+id = "I07"
+rule = "Unknown or unsupported capabilities fail closed"
+
+[[invariant]]
+id = "I08"
+rule = "Browser is optional"
+
+[[invariant]]
+id = "I09"
+rule = "Backend cannot widen grants"
+
+[[invariant]]
+id = "I10"
+rule = "Executor results cannot self-certify verification"
+
+[[invariant]]
+id = "I11"
+rule = "Local isolation enforced independently of Control"
+
+[[invariant]]
+id = "I12"
+rule = "Bound resource consumption"
+
+[[invariant]]
+id = "I13"
+rule = "No claims without exact evidence"
+
+[[invariant]]
+id = "I14"
+rule = "No implicit evidence transfer across backends"
+
+[[invariant]]
+id = "I15"
+rule = "Substrate optional for existing Linura"
+
+[[invariant]]
+id = "I16"
+rule = "Minimize mandatory runtime dependencies"
+
+[[invariant]]
+id = "I17"
+rule = "No empty future implementation scaffolds"
+
+[[invariant]]
+id = "I18"
+rule = "Preserve existing Linura releases and compatibility"
+
+[[invariant]]
+id = "I19"
+rule = "No duplicated semantic contracts or competing truth"
+
+[[invariant]]
+id = "I20"
+rule = "Never weaken security or qualification for speed"

@@ -1,0 +1,134 @@
+schema_version = 1
+maturity_order = ["planned", "foundation", "integrated-experimental", "stable"]
+[[component]]
+id = "xtask"
+path = "tools/xtask"
+phase = "P00"
+maturity = "foundation"
+scope = "Repository foundation quality command; no runtime or qualification authority"
+
+[[component]]
+id = "linura-substrate"
+path = "crates/linura-substrate"
+phase = "P04"
+maturity = "planned"
+scope = "Public mechanism facade"
+
+[[component]]
+id = "linura-substrate-core"
+path = "crates/linura-substrate-core"
+phase = "P01"
+maturity = "planned"
+scope = "Substrate-local types, no Linura semantic identity duplication"
+
+[[component]]
+id = "linura-substrate-wasm"
+path = "crates/linura-substrate-wasm"
+phase = "P01"
+maturity = "planned"
+scope = "Core Wasm decoder, validator and interpreter"
+
+[[component]]
+id = "linura-substrate-memory"
+path = "crates/linura-substrate-memory"
+phase = "P02"
+maturity = "planned"
+scope = "Linear memory, address spaces and isolation"
+
+[[component]]
+id = "linura-substrate-wasi"
+path = "crates/linura-substrate-wasi"
+phase = "P03"
+maturity = "planned"
+scope = "WASI, WIT and component interfaces"
+
+[[component]]
+id = "linura-substrate-runtime"
+path = "crates/linura-substrate-runtime"
+phase = "P04"
+maturity = "planned"
+scope = "Local execution composition, limits and scheduling"
+
+[[component]]
+id = "linura-substrate-hosted"
+path = "crates/linura-substrate-hosted"
+phase = "P04"
+maturity = "planned"
+scope = "Native hosted mechanism adapter"
+
+[[component]]
+id = "linura-substrate-ir"
+path = "crates/linura-substrate-ir"
+phase = "P06"
+maturity = "planned"
+scope = "Compiler intermediate representation"
+
+[[component]]
+id = "linura-substrate-compiler"
+path = "crates/linura-substrate-compiler"
+phase = "P06"
+maturity = "planned"
+scope = "JIT/AOT, executable memory and code identity"
+
+[[component]]
+id = "linura-substrate-translation"
+path = "crates/linura-substrate-translation"
+phase = "P07"
+maturity = "planned"
+scope = "Native ISA translation"
+
+[[component]]
+id = "linura-substrate-linux"
+path = "crates/linura-substrate-linux"
+phase = "P08"
+maturity = "planned"
+scope = "Linux compatibility mechanisms; separate upstream kernel boundary"
+
+[[component]]
+id = "linura-substrate-device"
+path = "crates/linura-substrate-device"
+phase = "P09"
+maturity = "planned"
+scope = "Virtual device and substrate I/O mechanisms"
+
+[[component]]
+id = "linura-substrate-vm"
+path = "crates/linura-substrate-vm"
+phase = "P09"
+maturity = "planned"
+scope = "Virtualized substrate backend"
+
+[[component]]
+id = "linura-substrate-state"
+path = "crates/linura-substrate-state"
+phase = "P10"
+maturity = "planned"
+scope = "Checkpoint and local execution state"
+
+[[component]]
+id = "linura-substrate-browser"
+path = "crates/linura-substrate-browser"
+phase = "P11"
+maturity = "planned"
+scope = "Browser deployment and host glue"
+
+[[component]]
+id = "linura-substrate-hal"
+path = "crates/linura-substrate-hal"
+phase = "P14"
+maturity = "planned"
+scope = "Substrate-specific hardware abstraction and mediation"
+
+[[component]]
+id = "linura-substrate-metal"
+path = "crates/linura-substrate-metal"
+phase = "P15"
+maturity = "planned"
+scope = "Bare-metal substrate backend"
+
+[[component]]
+id = "linura-substrate-drivers"
+path = "crates/linura-substrate-drivers"
+phase = "P16"
+maturity = "planned"
+scope = "Substrate-specific physical and virtual device implementations"

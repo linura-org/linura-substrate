@@ -1,0 +1,8 @@
+schema_version = 1
+mandatory_runtime = []
+approved_external = []
+research_only = ["Unkernel", "TryNix"]
+qualification_candidates = ["Wasmtime", "QEMU"]
+upstream_candidate = "Linux"
+upstream_import_approved = false
+floating_git_allowed = false
