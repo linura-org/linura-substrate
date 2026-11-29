@@ -1,0 +1,10 @@
+schema_version = 1
+[policy]
+no_parallel_authority = true
+no_guest_privilege = true
+no_generic_privileged_shell = true
+unsafe_default = "forbid"
+forbidden_runtime_dependencies = ["linura-control", "linura-policy", "linura-planner", "linura-transaction", "linura-agent-runtime", "linura-persistence-sqlite"]
+[foundation]
+workspace_members = ["tools/xtask"]
+external_dependencies = []

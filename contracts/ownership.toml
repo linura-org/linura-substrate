@@ -1,0 +1,65 @@
+schema_version = 1
+[authority]
+owns_system_policy = false
+owns_system_authorization = false
+owns_global_planning = false
+owns_managed_transactions = false
+owns_qualification_promotion = false
+owns_canonical_observation = false
+owns_independent_system_verification = false
+[mechanisms]
+wasm = true
+wasi = true
+component_model = true
+compiler = true
+binary_translation = true
+linux_compatibility = true
+portable_execution = true
+substrate_isolation = true
+virtual_devices = true
+substrate_hardware = true
+checkpoint_primitives = true
+
+[[canonical_owner]]
+responsibility = "system policy, planning, authority and global orchestration"
+owner = "linura-control / linura-planner / linura-policy"
+
+[[canonical_owner]]
+responsibility = "durable managed lifecycle and settlement"
+owner = "linura-control / linura-transaction / linura-persistence-sqlite"
+
+[[canonical_owner]]
+responsibility = "canonical observations and freshness"
+owner = "linura-observation / linura-observation-control"
+
+[[canonical_owner]]
+responsibility = "provider integration and effect correlation"
+owner = "linura-provider-sdk"
+
+[[canonical_owner]]
+responsibility = "platform and hardware evidence"
+owner = "linura-hardware"
+
+[[canonical_owner]]
+responsibility = "shared semantic identities"
+owner = "linura-core"
+
+[[canonical_owner]]
+responsibility = "public protocol and clients"
+owner = "linura-protocol / linura-sdk"
+
+[[canonical_owner]]
+responsibility = "graph and provenance"
+owner = "linura-graph / linura-provenance"
+
+[[canonical_owner]]
+responsibility = "agent, desktop, library, package and environment orchestration"
+owner = "Linura main repository"
+
+[[canonical_owner]]
+responsibility = "native Linux management, containers and ordinary VM lifecycle"
+owner = "Linura main repository"
+
+[[canonical_owner]]
+responsibility = "independent system effect verification and support promotion"
+owner = "Linura main repository"
